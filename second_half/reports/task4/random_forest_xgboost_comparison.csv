@@ -1,0 +1,3 @@
+Model,Best CV F1,Search Time (seconds),Best Parameters
+Random Forest,0.5664242424242424,19.7319700999999,"{'max_depth': 10, 'min_samples_leaf': 1, 'n_estimators': 150}"
+XGBoost,0.7117617866004963,4.41080420000003,"{'colsample_bytree': np.float64(0.6225646316108401), 'learning_rate': np.float64(0.21937964395737916), 'max_depth': 8, 'min_child_weight': 2, 'n_estimators': 241, 'scale_pos_weight': 19, 'subsample': np.float64(0.6733618039413735)}"

@@ -1,0 +1,4 @@
+Model,Best Threshold,Validation Precision,Validation Recall
+Logistic Regression,0.0779889682490681,0.18604651162790697,0.8
+Random Forest,0.09,0.3076923076923077,0.8
+XGBoost,0.006633673794567585,0.32,0.8

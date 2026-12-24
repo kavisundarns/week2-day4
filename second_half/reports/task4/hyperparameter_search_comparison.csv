@@ -1,0 +1,3 @@
+Method,Best CV F1,Execution Time (seconds),Combinations,CV Fits,Best Parameters
+GridSearchCV,0.5664242424242424,19.7319700999999,27,135,"{'max_depth': 10, 'min_samples_leaf': 1, 'n_estimators': 150}"
+RandomizedSearchCV,0.49523809523809526,22.072868799999924,20,100,"{'max_depth': 20, 'min_samples_leaf': 4, 'min_samples_split': 9, 'n_estimators': 201}"

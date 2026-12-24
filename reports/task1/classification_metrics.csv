@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1 Score
+Majority Class,0.95,0.0,0.0,0.0
+Logistic Regression,0.9475,0.0,0.0,0.0
+Balanced Logistic Regression,0.75,0.13636363636363635,0.75,0.23076923076923078
